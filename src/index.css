@@ -1,0 +1,42 @@
+/* Imports */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 350px;
+  min-height: 100vh;
+}
+
+/* Variables */
+:root {
+  /* Colors */
+  --background-color: ;
+  --primary-color: ;
+  --secondary-color: ;
+  --button-color: ;
+  --text-color: ;
+
+  /* Spacing */
+  --spacing-small: 0.5rem;
+  --spacing-medium: 1rem;
+  --spacing-large: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Font */
+  --small-font: ;
+  --base-font: ;
+  --medium-font: ;
+  --large-font: ;
+  --xl-font: ;
+
+  --main-font: ;
+
+  /* Border Radius */
+  --border-radius-small: ;
+  --border-radius-medium: ;
+  --border-radius-large: ;
+}
