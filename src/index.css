@@ -27,11 +27,11 @@ body {
   --spacing-xl: 4rem;
 
   /* Font */
-  --small-font: ;
-  --base-font: ;
-  --medium-font: ;
-  --large-font: ;
-  --xl-font: ;
+  --small-font: 0.75;
+  --base-font: 1rem;
+  --medium-font: 1.25rem;
+  --large-font: 1.5rem;
+  --xl-font: 2rem;
 
   --main-font: ;
 
